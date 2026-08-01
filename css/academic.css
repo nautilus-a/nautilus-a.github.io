@@ -12732,23 +12732,21 @@ ul.ul-papers li .description p.emph {
     }
 }
 
-@media only screen and (min-width: 769px) and (max-width: 927px) {
-    ul.ul-papers li .img {
-        max-width: 200px
-    }
-
-    ul.ul-papers div {
-        display: inline-block
-    }
-}
-
 @media only screen and (min-width: 769px) {
-    ul.ul-papers li .img {
-        max-width: 200px
+    ul.ul-papers li {
+        display: grid;
+        grid-template-columns: minmax(0, 200px) minmax(0, 1fr);
+        column-gap: 10px;
+        align-items: start
     }
 
-    ul.ul-papers div {
-        display: inline-block
+    ul.ul-papers li .img {
+        max-width: none;
+        padding-right: 0
+    }
+
+    ul.ul-papers li .description {
+        min-width: 0
     }
 }
 

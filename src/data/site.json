@@ -1,0 +1,266 @@
+{
+  "profile": {
+    "name": "Sebin Lee",
+    "role": "Ph.D. Candidate",
+    "affiliation": "School of Computing, KAIST",
+    "affiliation_url": "https://cs.kaist.ac.kr/",
+    "lab": "Scalable Graphics, Vision, and Robotics (SGVR) Lab",
+    "lab_url": "https://sgvr.kaist.ac.kr",
+    "advisor": "Sung-Eui Yoon",
+    "advisor_url": "https://sgvr.kaist.ac.kr/~sungeui/",
+    "summary": "My research spans embodied AI, robotics, and 3D vision, aiming to build intelligent systems that perceive, reason, and act in complex environments.",
+    "email": "seb.lee@kaist.ac.kr",
+    "email_display": "seb.lee [at] kaist.ac.kr",
+    "address": "291 Daehak-ro, Yuseong-gu, Daejeon, Korea",
+    "cv_location": "Daejeon, Republic of Korea",
+    "website": "https://nautilus-a.github.io",
+    "scholar": "https://scholar.google.com/citations?user=tWqfaXgAAAAJ&hl=en",
+    "github": "https://github.com/nautilus-a",
+    "cv_pdf": "/resources/cv/Sebin_Lee_CV.pdf",
+    "photo": "/resources/profile.png"
+  },
+  "research_interests": [
+    {
+      "name": "Embodied AI and Robot Foundation Models",
+      "cv_name": "Embodied AI & Robot Foundation Models",
+      "detail": "vision-language-action models, world models",
+      "icon": "fa-robot"
+    },
+    {
+      "name": "3D Vision and Scene Generation",
+      "cv_name": "3D Vision & Scene Generation",
+      "detail": "semantic scenes, depth, optical flow",
+      "icon": "fa-cube"
+    },
+    {
+      "name": "Neural/Differentiable Rendering",
+      "cv_name": "Neural & Differentiable Rendering",
+      "detail": "dynamic radiance fields, deformable Gaussian splatting",
+      "icon": "fa-camera"
+    }
+  ],
+  "education": [
+    {
+      "degree": "Ph.D. in Computer Science",
+      "institution": "KAIST",
+      "advisor": "Sung-Eui Yoon",
+      "advisor_url": "https://sgvr.kaist.ac.kr/~sungeui/",
+      "start": "Mar. 2022",
+      "end": "Present"
+    },
+    {
+      "degree": "M.S. in Robotics Program",
+      "cv_degree": "M.S. in Robotics",
+      "institution": "KAIST",
+      "advisor": "Sung-Eui Yoon",
+      "advisor_url": "https://sgvr.kaist.ac.kr/~sungeui/",
+      "start": "Mar. 2020",
+      "end": "Feb. 2022"
+    },
+    {
+      "degree": "B.S. in Automotive Engineering",
+      "institution": "Hanyang University",
+      "start": "Mar. 2013",
+      "end": "Feb. 2020",
+      "extra": "Military service: 2017–2019"
+    },
+    {
+      "degree": "Incheon Science High School",
+      "institution": "Incheon Science High School",
+      "hide_degree_in_cv": true,
+      "start": "Mar. 2011",
+      "end": "Feb. 2013"
+    }
+  ],
+  "publications": [
+    {
+      "title": "MorphGS: Morphology-Adaptive Articulated 3D Motion Transfer from Videos",
+      "authors": ["Taeyeon Kim", "Youngju Na", "Jumin Lee", "Sebin Lee", "Minhyuk Sung", "Sung-Eui Yoon"],
+      "equal_contribution": ["Taeyeon Kim", "Youngju Na"],
+      "venue": "European Conference on Computer Vision (ECCV) 2026",
+      "image": "/resources/paper/ECCV26.png",
+      "image_alt": "MorphGS overview",
+      "links": {
+        "Paper": "https://arxiv.org/abs/2601.02716",
+        "Code": "https://github.com/xodus777/MorphGS",
+        "Project": "https://xodus777.github.io/MorphGS/"
+      }
+    },
+    {
+      "title": "Visual-RRT: Finding Paths toward Visual-Goals via Differentiable Rendering",
+      "authors": ["Sebin Lee", "Jumin Lee", "Taeyeon Kim", "Youngju Na", "Woobin Im", "Sung-Eui Yoon"],
+      "equal_contribution": ["Sebin Lee", "Jumin Lee"],
+      "venue": "IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR) 2026",
+      "image": "/resources/paper/CVPR26.png",
+      "note": "Highlight paper",
+      "links": {
+        "Paper": "https://arxiv.org/pdf/2604.16388",
+        "Project": "https://sgvr.kaist.ac.kr/Visual-RRT/"
+      }
+    },
+    {
+      "title": "CLaD: Planning with Grounded Foresight via Cross-Modal Latent Dynamics",
+      "authors": ["Andrew Jeong", "Jaemin Kim", "Sebin Lee", "Sung-Eui Yoon"],
+      "venue": "IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR) 2026",
+      "image": "/resources/paper/CVPR26_CLaD.png",
+      "note": "Highlight paper",
+      "links": {
+        "Paper": "https://arxiv.org/pdf/2603.29409",
+        "Project": "https://andrewwwj.github.io/clad/"
+      }
+    },
+    {
+      "title": "CrossTrack-UAV: A Real-World Dataset and Baseline for Cross-View Multi-Object Tracking using Fixed-Wing UAVs",
+      "authors": ["Chungsu Jang", "Youngjung Kim", "Sebin Lee", "Wonsuk Kwon", "Tae Hyun Kim", "Yong-Duk Kim", "Sung-Eui Yoon"],
+      "venue": "IEEE Robotics and Automation Letters (RA-L) 2026",
+      "image": "/resources/paper/RAL26.png",
+      "links": {
+        "Paper": "https://ieeexplore.ieee.org/document/11513999"
+      }
+    },
+    {
+      "title": "Beyond the Patch: Exploring Vulnerabilities of Visuomotor Policies via Viewpoint-Consistent 3D Adversarial Object",
+      "authors": ["Chanmi Lee", "Minsung Yoon", "Woo Jae Kim", "Sebin Lee", "Sung-Eui Yoon"],
+      "venue": "IEEE International Conference on Robotics and Automation (ICRA) 2026",
+      "image": "/resources/paper/ICRA26.png",
+      "links": {
+        "Paper": "https://arxiv.org/pdf/2603.04913",
+        "Project": "https://chan-mi-lee.github.io/3DAdvObj/"
+      }
+    },
+    {
+      "title": "SemCity: Semantic Scene Generation with Triplane Diffusion",
+      "authors": ["Jumin Lee", "Sebin Lee", "Changho Jo", "Woobin Im", "Juhyeong Seon", "Sung-Eui Yoon"],
+      "equal_contribution": ["Jumin Lee", "Sebin Lee"],
+      "venue": "IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR) 2024",
+      "image": "/resources/paper/CVPR24.png",
+      "links": {
+        "Paper": "https://arxiv.org/abs/2403.07773",
+        "Code": "https://github.com/zoomin-lee/SemCity",
+        "Project": "https://sgvr.kaist.ac.kr/SemCity"
+      }
+    },
+    {
+      "title": "LiDAR-camera Online Calibration by Representing Local Feature and Global Spatial Context",
+      "authors": ["SeongJoo Moon", "Sebin Lee", "Dong He", "Sung-Eui Yoon"],
+      "venue": "IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS) 2024",
+      "image": "/resources/paper/IROS24.png",
+      "links": {
+        "Paper": "https://sgvr.kaist.ac.kr/wp-content/uploads/2024/09/CalibFormerNet_Moon.pdf"
+      }
+    },
+    {
+      "title": "Regularizing Dynamic Radiance Fields with Kinematic Fields",
+      "authors": ["Woobin Im", "Geonho Cha", "Sebin Lee", "Jumin Lee", "Juhyeong Seon", "Dongyoon Wee", "Sung-Eui Yoon"],
+      "venue": "European Conference on Computer Vision (ECCV) 2024",
+      "image": "/resources/paper/ECCV24.png",
+      "links": {
+        "Paper": "https://arxiv.org/abs/2407.14059",
+        "Code": "https://github.com/iwbn/kinematic-fields/"
+      }
+    },
+    {
+      "title": "Extending Segment Anything Model into Auditory and Temporal Dimensions for Audio-Visual Segmentation",
+      "authors": ["Juhyeong Seon", "Woobin Im", "Sebin Lee", "Jumin Lee", "Sung-Eui Yoon"],
+      "venue": "International Conference on Image Processing (ICIP) 2024",
+      "cv_venue": "IEEE International Conference on Image Processing (ICIP) 2024",
+      "image": "/resources/paper/ICIP24.png",
+      "links": {
+        "Paper": "https://arxiv.org/abs/2406.06163",
+        "Code": "https://github.com/Sunjuhyeong/SAM_STBAVA"
+      }
+    },
+    {
+      "title": "CCTV-Informed Human-Aware Robot Navigation in Crowded Indoor Environments",
+      "authors": ["Mincheul Kim", "Youngsun Kwon", "Sebin Lee", "Sung-Eui Yoon"],
+      "venue": "IEEE Robotics and Automation Letters (RA-L) 2024",
+      "image": "/resources/paper/RAL24.png",
+      "links": {
+        "Paper": "https://sgvr.kaist.ac.kr/~mckim/RA-L23_CIGP-DRL/Manuscript.pdf"
+      }
+    },
+    {
+      "title": "Multi-Resolution Distillation for Self-Supervised Monocular Depth Estimation",
+      "authors": ["Sebin Lee", "Woobin Im", "Sung-Eui Yoon"],
+      "venue": "Pattern Recognition Letters (PR-L) 2023",
+      "image": "/resources/paper/PRL23.png",
+      "links": {
+        "Paper": "https://doi.org/10.1016/j.patrec.2023.11.001"
+      }
+    },
+    {
+      "title": "Diffusion Probabilistic Models for Scene-Scale 3D Categorical Data",
+      "authors": ["Jumin Lee", "Woobin Im", "Sebin Lee", "Sung-Eui Yoon"],
+      "venue": "Image Processing and Image Understanding (IPIU) 2023",
+      "image": "/resources/paper/IPIU23.png",
+      "website_note": "Best Paper Award",
+      "cv_note": "Grand Prize Award",
+      "links": {
+        "Paper": "https://arxiv.org/abs/2301.00527",
+        "Code": "https://github.com/zoomin-lee/scene-scale-diffusion"
+      }
+    },
+    {
+      "title": "Semi-Supervised Learning of Optical Flow by Flow Supervisor",
+      "authors": ["Woobin Im", "Sebin Lee", "Sung-Eui Yoon"],
+      "venue": "European Conference on Computer Vision (ECCV) 2022",
+      "image": "/resources/paper/ECCV22.png",
+      "links": {
+        "Paper": "https://arxiv.org/pdf/2207.10314",
+        "Code": "https://github.com/iwbn/flow-supervisor",
+        "Video": "https://www.youtube.com/watch?v=R9WuMcdNhmE"
+      }
+    },
+    {
+      "title": "Dynamic Humanoid Locomotion Over Rough Terrain With Streamlined Perception-Control Pipeline",
+      "authors": ["Moonyoung Lee", "Youngsun Kwon", "Sebin Lee", "JongHun Choe", "Junyong Park", "Hyobin Jeong", "Yujin Heo", "Min-su Kim", "Jo Sungho", "Sung-Eui Yoon", "Jun-Ho Oh"],
+      "venue": "IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS) 2021",
+      "image": "/resources/paper/IROS21.png",
+      "links": {
+        "Paper": "https://ieeexplore.ieee.org/document/9636218"
+      }
+    },
+    {
+      "title": "Self-Supervised Visual Odometry via Frame Interpolation",
+      "authors": ["Sebin Lee", "Woobin Im", "Sung-Eui Yoon"],
+      "venue": "Korea Robotics Society Annual Conference (KRoC) 2021",
+      "image": "/resources/paper/KRoC21.png",
+      "links": {
+        "Paper": "https://sgvr.kaist.ac.kr/wp-content/uploads/2021/06/KRoC2021_SebinLee_Final_submission_version.pdf"
+      }
+    }
+  ],
+  "awards": [
+    {
+      "title": "College of Engineering Master's and Ph.D. Venture Research Program",
+      "organization": "KAIST",
+      "year": "2025"
+    },
+    {
+      "title": "Best Paper Award",
+      "organization": "KAIST",
+      "year": "2024"
+    },
+    {
+      "title": "NRF Ph.D. Fellowship",
+      "website_title": "Winner, NRF Ph.D. Fellowship",
+      "organization": "National Research Foundation of Korea",
+      "year": "2024"
+    },
+    {
+      "title": "Grand Prize Award",
+      "organization": "35th Workshop on Image Processing and Image Understanding",
+      "website_organization": "35th Workshop on Image Processing and Image Understanding (IPIU)",
+      "year": "2023"
+    },
+    {
+      "title": "Full Tuition Scholarship",
+      "organization": "Hanyang University",
+      "year": "2013–2020"
+    }
+  ],
+  "cv": {
+    "first_page_publications": 6,
+    "last_updated": "July 2026"
+  }
+}
