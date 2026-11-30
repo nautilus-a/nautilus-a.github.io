@@ -16,8 +16,8 @@
     "website": "https://nautilus-a.github.io",
     "scholar": "https://scholar.google.com/citations?user=tWqfaXgAAAAJ&hl=en",
     "github": "https://github.com/nautilus-a",
-    "cv_pdf": "/resources/cv/Sebin_Lee_CV.pdf",
-    "photo": "/resources/profile.png"
+    "cv_pdf": "./resources/cv/Sebin_Lee_CV.pdf",
+    "photo": "./resources/profile.png"
   },
   "research_interests": [
     {
@@ -78,7 +78,7 @@
       "authors": ["Taeyeon Kim", "Youngju Na", "Jumin Lee", "Sebin Lee", "Minhyuk Sung", "Sung-Eui Yoon"],
       "equal_contribution": ["Taeyeon Kim", "Youngju Na"],
       "venue": "European Conference on Computer Vision (ECCV) 2026",
-      "image": "/resources/paper/ECCV26.png",
+      "image": "./resources/paper/ECCV26.png",
       "image_alt": "MorphGS overview",
       "links": {
         "Paper": "https://arxiv.org/abs/2601.02716",
@@ -91,7 +91,7 @@
       "authors": ["Sebin Lee", "Jumin Lee", "Taeyeon Kim", "Youngju Na", "Woobin Im", "Sung-Eui Yoon"],
       "equal_contribution": ["Sebin Lee", "Jumin Lee"],
       "venue": "IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR) 2026",
-      "image": "/resources/paper/CVPR26.png",
+      "image": "./resources/paper/CVPR26.png",
       "note": "Highlight paper",
       "links": {
         "Paper": "https://arxiv.org/pdf/2604.16388",
@@ -102,7 +102,7 @@
       "title": "CLaD: Planning with Grounded Foresight via Cross-Modal Latent Dynamics",
       "authors": ["Andrew Jeong", "Jaemin Kim", "Sebin Lee", "Sung-Eui Yoon"],
       "venue": "IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR) 2026",
-      "image": "/resources/paper/CVPR26_CLaD.png",
+      "image": "./resources/paper/CVPR26_CLaD.png",
       "note": "Highlight paper",
       "links": {
         "Paper": "https://arxiv.org/pdf/2603.29409",
@@ -113,7 +113,7 @@
       "title": "CrossTrack-UAV: A Real-World Dataset and Baseline for Cross-View Multi-Object Tracking using Fixed-Wing UAVs",
       "authors": ["Chungsu Jang", "Youngjung Kim", "Sebin Lee", "Wonsuk Kwon", "Tae Hyun Kim", "Yong-Duk Kim", "Sung-Eui Yoon"],
       "venue": "IEEE Robotics and Automation Letters (RA-L) 2026",
-      "image": "/resources/paper/RAL26.png",
+      "image": "./resources/paper/RAL26.png",
       "links": {
         "Paper": "https://ieeexplore.ieee.org/document/11513999"
       }
@@ -122,7 +122,7 @@
       "title": "Beyond the Patch: Exploring Vulnerabilities of Visuomotor Policies via Viewpoint-Consistent 3D Adversarial Object",
       "authors": ["Chanmi Lee", "Minsung Yoon", "Woo Jae Kim", "Sebin Lee", "Sung-Eui Yoon"],
       "venue": "IEEE International Conference on Robotics and Automation (ICRA) 2026",
-      "image": "/resources/paper/ICRA26.png",
+      "image": "./resources/paper/ICRA26.png",
       "links": {
         "Paper": "https://arxiv.org/pdf/2603.04913",
         "Project": "https://chan-mi-lee.github.io/3DAdvObj/"
@@ -133,7 +133,7 @@
       "authors": ["Jumin Lee", "Sebin Lee", "Changho Jo", "Woobin Im", "Juhyeong Seon", "Sung-Eui Yoon"],
       "equal_contribution": ["Jumin Lee", "Sebin Lee"],
       "venue": "IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR) 2024",
-      "image": "/resources/paper/CVPR24.png",
+      "image": "./resources/paper/CVPR24.png",
       "links": {
         "Paper": "https://arxiv.org/abs/2403.07773",
         "Code": "https://github.com/zoomin-lee/SemCity",
@@ -144,7 +144,7 @@
       "title": "LiDAR-camera Online Calibration by Representing Local Feature and Global Spatial Context",
       "authors": ["SeongJoo Moon", "Sebin Lee", "Dong He", "Sung-Eui Yoon"],
       "venue": "IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS) 2024",
-      "image": "/resources/paper/IROS24.png",
+      "image": "./resources/paper/IROS24.png",
       "links": {
         "Paper": "https://sgvr.kaist.ac.kr/wp-content/uploads/2024/09/CalibFormerNet_Moon.pdf"
       }
@@ -153,7 +153,7 @@
       "title": "Regularizing Dynamic Radiance Fields with Kinematic Fields",
       "authors": ["Woobin Im", "Geonho Cha", "Sebin Lee", "Jumin Lee", "Juhyeong Seon", "Dongyoon Wee", "Sung-Eui Yoon"],
       "venue": "European Conference on Computer Vision (ECCV) 2024",
-      "image": "/resources/paper/ECCV24.png",
+      "image": "./resources/paper/ECCV24.png",
       "links": {
         "Paper": "https://arxiv.org/abs/2407.14059",
         "Code": "https://github.com/iwbn/kinematic-fields/"
@@ -164,7 +164,7 @@
       "authors": ["Juhyeong Seon", "Woobin Im", "Sebin Lee", "Jumin Lee", "Sung-Eui Yoon"],
       "venue": "International Conference on Image Processing (ICIP) 2024",
       "cv_venue": "IEEE International Conference on Image Processing (ICIP) 2024",
-      "image": "/resources/paper/ICIP24.png",
+      "image": "./resources/paper/ICIP24.png",
       "links": {
         "Paper": "https://arxiv.org/abs/2406.06163",
         "Code": "https://github.com/Sunjuhyeong/SAM_STBAVA"
@@ -174,7 +174,7 @@
       "title": "CCTV-Informed Human-Aware Robot Navigation in Crowded Indoor Environments",
       "authors": ["Mincheul Kim", "Youngsun Kwon", "Sebin Lee", "Sung-Eui Yoon"],
       "venue": "IEEE Robotics and Automation Letters (RA-L) 2024",
-      "image": "/resources/paper/RAL24.png",
+      "image": "./resources/paper/RAL24.png",
       "links": {
         "Paper": "https://sgvr.kaist.ac.kr/~mckim/RA-L23_CIGP-DRL/Manuscript.pdf"
       }
@@ -183,7 +183,7 @@
       "title": "Multi-Resolution Distillation for Self-Supervised Monocular Depth Estimation",
       "authors": ["Sebin Lee", "Woobin Im", "Sung-Eui Yoon"],
       "venue": "Pattern Recognition Letters (PR-L) 2023",
-      "image": "/resources/paper/PRL23.png",
+      "image": "./resources/paper/PRL23.png",
       "links": {
         "Paper": "https://doi.org/10.1016/j.patrec.2023.11.001"
       }
@@ -192,7 +192,7 @@
       "title": "Diffusion Probabilistic Models for Scene-Scale 3D Categorical Data",
       "authors": ["Jumin Lee", "Woobin Im", "Sebin Lee", "Sung-Eui Yoon"],
       "venue": "Image Processing and Image Understanding (IPIU) 2023",
-      "image": "/resources/paper/IPIU23.png",
+      "image": "./resources/paper/IPIU23.png",
       "website_note": "Best Paper Award",
       "cv_note": "Grand Prize Award",
       "links": {
@@ -204,7 +204,7 @@
       "title": "Semi-Supervised Learning of Optical Flow by Flow Supervisor",
       "authors": ["Woobin Im", "Sebin Lee", "Sung-Eui Yoon"],
       "venue": "European Conference on Computer Vision (ECCV) 2022",
-      "image": "/resources/paper/ECCV22.png",
+      "image": "./resources/paper/ECCV22.png",
       "links": {
         "Paper": "https://arxiv.org/pdf/2207.10314",
         "Code": "https://github.com/iwbn/flow-supervisor",
@@ -215,7 +215,7 @@
       "title": "Dynamic Humanoid Locomotion Over Rough Terrain With Streamlined Perception-Control Pipeline",
       "authors": ["Moonyoung Lee", "Youngsun Kwon", "Sebin Lee", "JongHun Choe", "Junyong Park", "Hyobin Jeong", "Yujin Heo", "Min-su Kim", "Jo Sungho", "Sung-Eui Yoon", "Jun-Ho Oh"],
       "venue": "IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS) 2021",
-      "image": "/resources/paper/IROS21.png",
+      "image": "./resources/paper/IROS21.png",
       "links": {
         "Paper": "https://ieeexplore.ieee.org/document/9636218"
       }
@@ -224,7 +224,7 @@
       "title": "Self-Supervised Visual Odometry via Frame Interpolation",
       "authors": ["Sebin Lee", "Woobin Im", "Sung-Eui Yoon"],
       "venue": "Korea Robotics Society Annual Conference (KRoC) 2021",
-      "image": "/resources/paper/KRoC21.png",
+      "image": "./resources/paper/KRoC21.png",
       "links": {
         "Paper": "https://sgvr.kaist.ac.kr/wp-content/uploads/2021/06/KRoC2021_SebinLee_Final_submission_version.pdf"
       }

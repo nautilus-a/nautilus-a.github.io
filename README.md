@@ -30,3 +30,14 @@ Generate the HTML files and PDF (requires Chrome or Chromium):
 ```bash
 python3 scripts/build.py --pdf
 ```
+
+## Local preview
+
+Open the generated `index.html` directly in a browser. Local styles, scripts,
+images, and the CV use paths relative to this file, so the same output works
+with `file://` and GitHub Pages. Keep local asset paths in the template and
+`src/data/site.json` relative to the generated root `index.html`.
+
+External fonts, icons, and JavaScript libraries still require internet access.
+The theme's search requires an HTTP server and a search index (`index.json`),
+which this repository does not currently generate.
