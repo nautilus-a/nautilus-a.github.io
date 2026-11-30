@@ -232,6 +232,11 @@
   ],
   "awards": [
     {
+      "title": "Winner, Qualcomm Innovation Fellowship Korea",
+      "organization": "Qualcomm",
+      "year": "2026"
+    },
+    {
       "title": "College of Engineering Master's and Ph.D. Venture Research Program",
       "organization": "KAIST",
       "year": "2025"
@@ -261,6 +266,6 @@
   ],
   "cv": {
     "first_page_publications": 6,
-    "last_updated": "July 2026"
+    "last_updated": "November 2026"
   }
 }
